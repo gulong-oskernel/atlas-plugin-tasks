@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+cookies.json
+.env
+.DS_Store
+Thumbs.db

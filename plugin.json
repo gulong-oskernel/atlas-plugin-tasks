@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "tasks",
+  "name": "定时任务",
+  "version": "0.1.0",
+  "description": "自己建的定时任务上次跑成没有；连着 3 次没跑成提醒。Windows 任务计划程序、Linux systemd、macOS launchd。",
+  "author": "gulong-oskernel",
+  "license": "MIT",
+  "repository": "https://github.com/gulong-oskernel/atlas-plugin-tasks",
+  "collect": {
+    "cmd": [
+      "python",
+      "scripts/collect.py"
+    ],
+    "everyS": 180,
+    "timeoutS": 60,
+    "placement": "node"
+  },
+  "replaces": "tasks",
+  "requires": {
+    "tools": [
+      "python"
+    ],
+    "os": [
+      "windows",
+      "linux",
+      "macos"
+    ]
+  },
+  "pages": [
+    {
+      "key": "intro",
+      "title": "介绍",
+      "file": "docs/intro.md"
+    },
+    {
+      "key": "usage",
+      "title": "使用",
+      "file": "docs/usage.md"
+    }
+  ]
+}
